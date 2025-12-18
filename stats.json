@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "total_visits": 37,
+    "successful_visits": 29,
+    "failed_visits": 7,
+    "success_rate": "78.38%",
+    "total_ads_found": 114,
+    "total_ads_clicked": 55,
+    "avg_ads_per_visit": "3.08",
+    "elapsed_seconds": 18666.322255,
+    "visits_per_hour": "7.14"
+  },
+  "by_url": {
+    "https://moviestream.cc/movies": 14,
+    "https://moviestream.cc/tvshows": 15
+  },
+  "by_country": {
+    "US": 5,
+    "UK": 5,
+    "CA": 3,
+    "DE": 4,
+    "FR": 4,
+    "AU": 4,
+    "JP": 4
+  },
+  "start_time": "2025-12-18T02:04:06.691746",
+  "last_update": "2025-12-18T07:15:13.023800"
+}
